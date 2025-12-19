@@ -1,0 +1,41 @@
+.first-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;          /* container width */
+    margin: 20px auto;   /* center horizontally on page */
+}
+
+.home-link {
+    text-align : center;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 2px solid black; /* the rounded rectangle */
+    border-radius: 25px;
+    padding: 5px 10px;
+}
+
+.search-bar input {
+    width: 300px;      /* make it bigger */
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+.search-bar button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.search-bar button img {
+    width: 25px;       /* bigger button icon */
+    height: auto;
+}
